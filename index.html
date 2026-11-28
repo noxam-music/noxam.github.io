@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="images/logo.webp">
-    <title>NoxAm — Digital Archive</title>
+    <!-- Убедись, что расширение файла логотипа совпадает с реальным файлом в папке images -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>Vox Void — Original Alternative & Trip-Rock</title>
+    <meta name="description" content="Vox Void — независимый музыкальный проект Романа Попова. Авторские тексты, авторская музыка и AI-вокал на стыке альтернативного, прогрессивного и трип-рока.">
 
     <style>
         * {
@@ -38,11 +40,12 @@
         }
 
         .logo {
-            font-size: 28px;
+            font-size: 26px;
             font-weight: 700;
             letter-spacing: 5px;
             color: #72c9c4;
             text-decoration: none;
+            text-transform: uppercase;
         }
 
         nav a {
@@ -89,10 +92,10 @@
 
         h1 {
             margin: 0 0 24px 0;
-            font-size: clamp(52px, 8vw, 100px);
-            line-height: 0.9;
+            font-size: clamp(52px, 8vw, 96px);
+            line-height: 0.95;
             font-weight: 700;
-            letter-spacing: -4px;
+            letter-spacing: -3px;
             color: #e4eeee;
         }
 
@@ -102,9 +105,27 @@
             color: #9eb0af;
         }
 
+        .formula-badge {
+            display: inline-block;
+            margin-top: 20px;
+            font-size: 13px;
+            letter-spacing: 1px;
+            color: #72c9c4;
+            background: rgba(114, 201, 196, 0.06);
+            border: 1px solid rgba(114, 201, 196, 0.2);
+            padding: 8px 14px;
+            border-radius: 4px;
+        }
+
+        .hero-actions {
+            margin-top: 32px;
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
         .archive-link {
             display: inline-block;
-            margin-top: 36px;
             padding: 14px 24px;
             border: 1px solid #3b8f8b;
             color: #72c9c4;
@@ -132,7 +153,7 @@
             width: 100%;
             max-width: 380px;
             height: auto;
-            opacity: 1.0; /* стильный прозрачный знак */
+            opacity: 1.0;
             filter: drop-shadow(0 0 35px rgba(114, 201, 196, 0.15));
             transition: opacity 0.3s ease, transform 0.3s ease;
             user-select: none;
@@ -198,6 +219,7 @@
             display: flex;
             align-items: center;
             gap: 14px;
+            flex-wrap: wrap;
         }
 
         .btn-page {
@@ -367,7 +389,7 @@
 
             .hero-logo {
                 max-width: 220px;
-                opacity: 0.3;
+                opacity: 0.85;
             }
 
             .latest-card {
@@ -410,10 +432,10 @@
 <div class="page">
 
     <header>
-        <a class="logo" href="index.html">NOXAM</a>
+        <a class="logo" href="index.html">VOX VOID</a>
 
         <nav>
-            <a href="archive.html">ARCHIVE</a>
+            <a href="releases.html">RELEASES</a>
             <a href="about.html">ABOUT</a>
         </nav>
     </header>
@@ -423,24 +445,28 @@
         <section class="hero">
             <div class="intro">
                 <div class="classification">
-                    Digital Archive / Original Music
+                    Alternative / Progressive / Trip-Rock
                 </div>
 
-                <h1>NoxAm</h1>
+                <h1>Vox Void</h1>
 
                 <div class="description">
-                    Музыка, тексты и следы их создания.
-                    Независимый архив оригинальных произведений
-                    на пересечении человеческого творчества и технологий.
+                    Музыкальный проект Романа Попова. Гипнотический бас, минималистичные гитарные рисунки и меланхоличная атмосфера на стыке альтернативного, прогрессивного и трип-рока.
                 </div>
 
-                <a class="archive-link" href="archive.html">
-                    Enter the archive →
-                </a>
+                <div class="formula-badge">
+                    авторские тексты + авторская музыка + AI-вокал
+                </div>
+
+                <div class="hero-actions">
+                    <a class="archive-link" href="releases.html">
+                        Слушать релизы →
+                    </a>
+                </div>
             </div>
 
             <div class="hero-visual">
-                <img class="hero-logo" src="images/logo.png" alt="NoxAm Symbol">
+                <img class="hero-logo" src="images/logo.png" alt="Vox Void Symbol">
             </div>
         </section>
 
@@ -450,19 +476,23 @@
 
             <div class="latest-card">
                 <div class="latest-left">
-                    <img class="latest-thumb" src="images/Obl-PianVech.webp" alt="Пьяный вечер" loading="lazy">
+                    <!-- Замени обложку, название, ссылку и файл страницы на актуальный релиз Vox Void -->
+                    <img class="latest-thumb" src="images/Obl-PianVech.webp" alt="Обложка релиза" loading="lazy">
                     <div class="latest-meta">
-                        <h3>Пьяный вечер</h3>
-                        <p>2026 • Original Single • Lyrics & Guitar by Roman Popov</p>
+                        <h3>Название актуального сингла</h3>
+                        <p>2026 • Vox Void • Авторские тексты и музыка / AI-вокал</p>
                     </div>
                 </div>
 
                 <div class="latest-actions">
-                    <a class="btn-ytm" href="https://music.youtube.com/watch?v=yzzg8P1BvsY" target="_blank" rel="noopener">
+                    <a class="btn-ytm" href="https://music.youtube.com/" target="_blank" rel="noopener">
                         YouTube Music ↗
                     </a>
-                    <a class="btn-page" href="pyanyj-vecher.html">
-                        Страница трека →
+                    <a class="btn-ytm" href="https://open.spotify.com/" target="_blank" rel="noopener">
+                        Spotify ↗
+                    </a>
+                    <a class="btn-page" href="releases.html">
+                        О треке →
                     </a>
                 </div>
             </div>
@@ -472,9 +502,9 @@
     <!-- ФУТЕР С КНОПКОЙ КОНТАКТОВ -->
     <footer>
         <button class="footer-author-btn" id="openContactModal">
-            NoxAm / Roman Popov ↗
+            Vox Void / Роман Попов ↗
         </button>
-        <span>Human created / AI assisted</span>
+        <span>Авторские тексты + авторская музыка + AI-вокал</span>
     </footer>
 
 </div>
@@ -485,11 +515,11 @@
         <button class="modal-close" id="closeContactModal">&times;</button>
         <div class="modal-tag">Contact / Creator</div>
         <h3>Роман Попов</h3>
-        <p>Автор проекта NoxAm. По вопросам сотрудничества, релизов и использования музыки:</p>
+        <p>Автор проекта Vox Void. По вопросам сотрудничества, релизов и поиска музыкантов для живого состава (Алматы):</p>
         
         <div class="modal-links">
-            <!-- Замени почту и телеграм на свои реальные контакты -->
-            <a href="noxam.music@gmail.com">Email: noxam.music@gmail.com ↗</a>
+            <!-- Обнови почту и Telegram под Vox Void -->
+            <a href="mailto:noxam.music@gmail.com">Email: noxam.music@gmail.com ↗</a>
             <a href="https://t.me/NoxAm_music" target="_blank" rel="noopener">Telegram ↗</a>
         </div>
     </div>
@@ -509,7 +539,6 @@
         modal.style.display = 'none';
     });
 
-    // Закрытие при клике мимо карточки в темную область
     window.addEventListener('click', (e) => {
         if (e.target === modal) {
             modal.style.display = 'none';

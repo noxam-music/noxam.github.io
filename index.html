@@ -471,32 +471,10 @@
         </section>
 
         <!-- БЛОК СВЕЖЕГО РЕЛИЗА -->
-        <section class="latest-section">
-            <div class="section-label">Новая песня</div>
-
-            <div class="latest-card">
-                <div class="latest-left">
-                    <!-- Замени обложку, название, ссылку и файл страницы на актуальный релиз Vox Void -->
-                   <img class="latest-thumb" src="images/Obl-PianVech.webp" alt="Обложка песни" loading="lazy">
-                        <div class="latest-meta">
-                        <h3>Название новой песни</h3>
-                        <p>2026 • Vox Void • Авторские тексты и музыка / AI-вокал</p>
-                    </div>
-            </div>
-
-                <div class="latest-actions">
-                    <a class="btn-ytm" href="https://music.youtube.com/" target="_blank" rel="noopener">
-                        YouTube Music ↗
-                    </a>
-                    <a class="btn-ytm" href="https://open.spotify.com/" target="_blank" rel="noopener">
-                        Spotify ↗
-                    </a>
-                    <a class="btn-page" href="songs.html">
-                        О песне →
-                    </a>
-                </div>
-            </div>
-        </section>
+    <section class="latest-section">
+    <div class="section-label">Новая песня</div>
+    <div id="latest-release-container"></div>
+</section>
     </main>
 
     <!-- ФУТЕР С КНОПКОЙ КОНТАКТОВ -->
@@ -545,6 +523,28 @@
         }
     });
 </script>
-
+<script src="tracks.js"></script>
+<script>
+    const latestContainer = document.getElementById('latest-release-container');
+    if (typeof TRACKS !== 'undefined' && TRACKS.length > 0 && latestContainer) {
+        const latest = TRACKS[0]; // Берем самую первую (свежую) песню из списка
+        latestContainer.innerHTML = `
+            <div class="latest-card">
+                <div class="latest-left">
+                    <img class="latest-thumb" src="${latest.cover}" alt="${latest.title}" loading="lazy">
+                    <div class="latest-meta">
+                        <h3>${latest.title}</h3>
+                        <p>${latest.year} • Vox Void • ${latest.meta}</p>
+                    </div>
+                </div>
+                <div class="latest-actions">
+                    ${latest.ytMusic ? `<a class="btn-ytm" href="${latest.ytMusic}" target="_blank" rel="noopener">YouTube Music ↗</a>` : ''}
+                    ${latest.spotify ? `<a class="btn-ytm" href="${latest.spotify}" target="_blank" rel="noopener">Spotify ↗</a>` : ''}
+                    <a class="btn-page" href="${latest.page}">О песне →</a>
+                </div>
+            </div>
+        `;
+    }
+</script>
 </body>
 </html>

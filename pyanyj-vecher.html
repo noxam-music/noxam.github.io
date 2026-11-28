@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="images/logo.webp">
-    <title>Пьяный вечер — NoxAm</title>
-    <meta name="description" content="Текст песни, история создания и клип на трек «Пьяный вечер» проекта NoxAm. Автор: Роман Попов.">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>Название песни — Vox Void</title>
+    <meta name="description" content="Текст песни, история создания и ссылки на стриминги трека «Название песни» проекта Vox Void (Роман Попов).">
 
     <style>
         * {
@@ -34,11 +34,12 @@
         }
 
         .logo {
-            font-size: 28px;
+            font-size: 26px;
             font-weight: 700;
             letter-spacing: 5px;
             color: #72c9c4;
             text-decoration: none;
+            text-transform: uppercase;
         }
 
         nav a {
@@ -66,6 +67,7 @@
             text-decoration: none;
             font-size: 13px;
             letter-spacing: 1px;
+            transition: color 0.2s ease;
         }
 
         .back-link:hover {
@@ -87,19 +89,20 @@
             letter-spacing: -1px;
             color: #e4eeee;
         }
-        .cover-wrapper {
-    margin: 25px 0 35px 0;
-    max-width: 400px; /* аккуратный квадратный размер на странице */
-}
 
-.cover-wrapper img {
-    width: 100%;
-    height: auto;
-    border-radius: 6px;
-    border: 1px solid rgba(74, 180, 177, 0.2);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-    display: block;
-}
+        .cover-wrapper {
+            margin: 25px 0 35px 0;
+            max-width: 400px;
+        }
+
+        .cover-wrapper img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            border: 1px solid rgba(74, 180, 177, 0.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            display: block;
+        }
 
         .metadata-box {
             border-left: 2px solid #e5a84b;
@@ -122,7 +125,7 @@
             display: flex;
             flex-wrap: wrap;
             gap: 12px;
-            margin: 30px 0 40px 0;
+            margin: 20px 0 40px 0;
         }
 
         .listen-btn {
@@ -154,7 +157,7 @@
             overflow: hidden;
             border-radius: 6px;
             border: 1px solid rgba(74, 180, 177, 0.2);
-            margin: 25px 0 45px 0;
+            margin: 20px 0 45px 0;
             background: #000;
         }
 
@@ -195,11 +198,17 @@
             font-size: 12px;
             display: flex;
             justify-content: space-between;
+            align-items: center;
         }
 
         @media (max-width: 700px) {
             header {
                 padding: 22px 6vw;
+            }
+
+            nav a {
+                margin-left: 14px;
+                font-size: 12px;
             }
 
             main {
@@ -215,6 +224,7 @@
                 padding: 18px 6vw;
                 gap: 15px;
                 flex-direction: column;
+                align-items: flex-start;
             }
         }
     </style>
@@ -222,106 +232,61 @@
 <body>
 
 <header>
-    <a class="logo" href="index.html">NOXAM</a>
+    <a class="logo" href="index.html">VOX VOID</a>
     <nav>
-        <a href="archive.html">ARCHIVE</a>
-        <a href="about.html">ABOUT</a>
+        <a href="songs.html">ПЕСНИ</a>
+        <a href="about.html">О ПРОЕКТЕ</a>
     </nav>
 </header>
 
 <main>
-    <a class="back-link" href="archive.html">← НАЗАД В АРХИВ</a>
+    <a class="back-link" href="songs.html">← ВСЕ ПЕСНИ</a>
 
-    <div class="classification">NoxAm / Track File</div>
-    <h1>Пьяный вечер</h1>
+    <div class="classification">Vox Void / Сингл</div>
+    <h1>Название песни</h1>
 
     <div class="cover-wrapper">
-        <img src="images/Obl-PianVech.webp" alt="Обложка релиза Пьяный вечер — NoxAm">
+        <img src="images/cover-name.webp" alt="Обложка песни — Vox Void">
     </div>
 
     <!-- 1. БЛОК АВТОРСТВА -->
     <div class="metadata-box">
-        <p><strong>Проект:</strong> NoxAm</p>
+        <p><strong>Проект:</strong> Vox Void</p>
         <p><strong>Автор музыки и слов:</strong> Роман Попов</p>
-        <p><strong>Гитарные партии:</strong> Роман Попов</p>
-        <p><strong>Вокал и аранжировка:</strong> AI assisted</p>
+        <p><strong>Вокал и продакшн:</strong> AI-вокал / аранжировка</p>
         <p><strong>Год релиза:</strong> 2026</p>
     </div>
 
     <!-- 2. ССЫЛКИ НА СТРИМИНГИ -->
-    <div class="section-title">Слушать релиз</div>
+    <div class="section-title">Слушать на площадках</div>
     <div class="listen-buttons">
-        <!-- Замени ссылку в href="..." на свою или добавь новые кнопки -->
-        <a class="listen-btn" href="https://music.yandex.ru" target="_blank" rel="noopener">Яндекс Музыка ↗</a>
-        <a class="listen-btn" href="https://open.spotify.com/track/2cZ7WrO3uhM6IbHCCZkHLn?si=f807fcb3ed2643da" target="_blank" rel="noopener">Spotify ↗</a>
-        <a class="listen-btn" href="https://music.apple.com/us/song/%D0%BF%D1%8C%D1%8F%D0%BD%D1%8B%D0%B9-%D0%B2%D0%B5%D1%87%D0%B5%D1%80/6782203340" target="_blank" rel="noopener">Apple Music ↗</a>
-        <a class="listen-btn" href="https://bandcamp.com" target="_blank" rel="noopener">Bandcamp ↗</a>
+        <a class="listen-btn" href="https://open.spotify.com/" target="_blank" rel="noopener">Spotify ↗</a>
+        <a class="listen-btn" href="https://music.apple.com/" target="_blank" rel="noopener">Apple Music ↗</a>
+        <a class="listen-btn" href="https://music.youtube.com/" target="_blank" rel="noopener">YouTube Music ↗</a>
+        <a class="listen-btn" href="https://zvuk.com/" target="_blank" rel="noopener">Звук ↗</a>
     </div>
 
-    <!-- 3. БЛОК ЮТУБ (КЛИП / ВИДЕО) -->
-    <div class="section-title">Видео / Клип</div>
+    <!-- 3. БЛОК ЮТУБ (раскомментируй, когда появится видео/визуализатор)
+    <div class="section-title">Видео</div>
     <div class="video-container">
-        <!-- Чтобы вставить свое видео, замени XXXXXX на ID твоего ролика с YouTube -->
-        <!-- Например, если ссылка https://www.youtube.com/watch?v=dQw4w9WgXcQ, то вставляем dQw4w9WgXcQ -->
-        <iframe src="https://www.youtube-nocookie.com/embed/4b1wceDd_wk" title="NoxAm Video" allowfullscreen></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/ID_ВИДЕО" title="Vox Void Video" allowfullscreen></iframe>
     </div>
+    -->
 
     <!-- 4. ТЕКСТ ПЕСНИ -->
     <div class="section-title">Текст песни</div>
-    <div class="lyrics">
-        Пьяный вечер
+    <div class="lyrics">Куплет 1
+Текст первого куплета...
 
-Как часто бывает на сердце паршиво,
-Как редко об этом мы говорим.
-И прячем слезу за улыбкой фальшивой
-И искренность чувств мы меняем на грим
+Припев
+Текст припева...
 
-Сколько же слов никто не услышал
-Сколько же слёз не увидел никто
-Сколько же песен ни разу не вышло
-Сколько отложено дел на потом.
-
-[Chorus]
-Пьяный вечер, гаснут свечи
-Мир от боли обесцвечен
-Сколько можно пить безбожно
-Всё так просто, всё так сложно.
-
-Как долго мы строим свои отношенья
-Как быстро мы рушим потом их дотла
-Мы видим ошибки в чужом поведеньи
-Себя же считаем прозрачней стекла
-
-Сколько же слов никто не услышал
-Сколько же слёз не увидел никто
-Сколько же песен ни разу не вышло
-Сколько отложено дел на потом.
-
-[Chorus]
-Пьяный вечер, гаснут свечи
-Мир от боли обесцвечен
-Сколько можно пить безбожно
-Всё так просто, всё так сложно.
-
-Сколько же слёз никто не увидит
-Сколько же слов не скажет никто
-Сколько же песен ни разу не выйдет
-И никогда не наступит "потом"
-
-[Chorus]
-Пьяный вечер, гаснут свечи
-Мир от боли обесцвечен
-Сколько можно пить безбожно
-Всё так просто, всё так сложно.
-        
-© 2025 Роман Попов. Все права защищены.
-
-    </div>
+© 2026 Роман Попов. Все права защищены.</div>
 </main>
 
 <footer>
-    <span>NoxAm / Roman Popov</span>
-    <span>Human created / AI assisted</span>
+    <span>Vox Void / Роман Попов</span>
+    <span>Авторские тексты + авторская музыка + AI-вокал</span>
 </footer>
 
 </body>

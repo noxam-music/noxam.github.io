@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/webp" href="images/fav.webp?v=2">
     <title>Пьяный вечер — Vox Void</title>
-    <meta name="description" content="Текст песни, история создания и ссылки на стриминги трека «Название песни» проекта Vox Void (Роман Попов).">
+    <meta name="description" content="Текст песни, аккорды и ссылки на стриминги трека «Пьяный вечер» проекта Vox Void (Роман Попов).">
 
     <style>
         * {
@@ -178,16 +178,27 @@
             text-transform: uppercase;
         }
 
-        .lyrics {
-            font-size: 17px;
+        .chords-box {
+            font-family: 'Consolas', 'Courier New', monospace;
+            font-size: 15px;
             color: #dce8e7;
-            white-space: pre-line;
-            line-height: 1.8;
-            letter-spacing: 0.3px;
             background: rgba(74, 180, 177, 0.04);
-            padding: 30px;
-            border-radius: 4px;
-            border: 1px solid rgba(74, 180, 177, 0.1);
+            border: 1px solid rgba(74, 180, 177, 0.15);
+            border-radius: 6px;
+            padding: 28px;
+            line-height: 1.65;
+            overflow-x: auto;
+            margin: 0;
+        }
+
+        .chord {
+            color: #e5a84b;
+            font-weight: 700;
+        }
+
+        .section-note {
+            color: #718584;
+            font-style: italic;
         }
 
         footer {
@@ -215,9 +226,9 @@
                 padding: 40px 6vw;
             }
 
-            .lyrics {
-                padding: 20px;
-                font-size: 15px;
+            .chords-box {
+                padding: 18px;
+                font-size: 13px;
             }
 
             footer {
@@ -246,7 +257,8 @@
     <h1>Пьяный вечер</h1>
 
     <div class="cover-wrapper">
-        <img src="images/cover-name.webp" alt="Обложка песни — Vox Void">
+        <!-- Поменяй имя файла на реальное в папке images/arts/ -->
+        <img src="images/arts/PjaVe.webp" alt="Обложка песни Пьяный вечер — Vox Void">
     </div>
 
     <!-- 1. БЛОК АВТОРСТВА -->
@@ -273,14 +285,16 @@
     </div>
     -->
 
-    <!-- 4. ТЕКСТ ПЕСНИ -->
-    <div class="section-title">Текст песни</div>
-    <div class="lyrics">Куплет 1
-Am		F	  
+    <!-- 4. ТЕКСТ И АККОРДЫ -->
+    <div class="section-title">Текст и аккорды</div>
+    <pre class="chords-box"><span class="section-note">[Куплет 1]</span>
+<span class="chord">Am                       F</span>
 Как часто бывает на сердце паршиво,
-Dm7		Esus4		E
+<span class="chord">Dm7                   Esus4      E</span>
 Как редко об этом мы говорим.
+<span class="chord">Am                       F</span>
 И прячем слезу за улыбкой фальшивой
+<span class="chord">Dm7                   Esus4      E</span>
 И искренность чувств мы меняем на грим
 
 Сколько же слов никто не услышал
@@ -288,13 +302,14 @@ Dm7		Esus4		E
 Сколько же песен ни разу не вышло
 Сколько отложено дел на потом.
 
-Припев:
-Am 	F 	Dm7 	Esus4 E
+<span class="section-note">[Припев]</span>
+<span class="chord">Am           F       Dm7         Esus4  E</span>
 Пьяный вечер, гаснут свечи
 Мир от боли обесцвечен
 Сколько можно пить безбожно
 Всё так просто, всё так сложно.
 
+<span class="section-note">[Куплет 2]</span>
 Как долго мы строим свои отношенья
 Как быстро мы рушим потом их дотла
 Мы видим ошибки в чужом поведеньи
@@ -305,24 +320,25 @@ Am 	F 	Dm7 	Esus4 E
 Сколько же песен ни разу не вышло
 Сколько отложено дел на потом.
 
-Припев:
+<span class="section-note">[Припев]</span>
 Пьяный вечер, гаснут свечи
 Мир от боли обесцвечен
 Сколько можно пить безбожно
 Всё так просто, всё так сложно.
 
+<span class="section-note">[Куплет 3]</span>
 Сколько же слёз никто не увидит
 Сколько же слов не скажет никто
 Сколько же песен ни разу не выйдет
-И никогда не наступит "потом"
+И никогда не наступит «потом»
 
-Припев:
+<span class="section-note">[Припев]</span>
 Пьяный вечер, гаснут свечи
 Мир от боли обесцвечен
 Сколько можно пить безбожно
 Всё так просто, всё так сложно.
 
-© 2026 Роман Попов. Все права защищены.</div>
+<span class="section-note">© 2026 Роман Попов. Все права защищены.</span></pre>
 </main>
 
 <footer>

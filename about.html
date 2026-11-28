@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About — NoxAm</title>
-    <link rel="icon" type="image/webp" href="images/logo.webp">
-    <meta name="description" content="О проекте NoxAm: манифест, авторская концепция и подход к созданию музыки на стыке человека и технологий.">
+    <title>О проекте — Vox Void</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <meta name="description" content="О проекте Vox Void: манифест Романа Попова, концепция звучания и честный подход к созданию музыки.">
 
     <style>
         * {
@@ -40,11 +40,12 @@
         }
 
         .logo {
-            font-size: 28px;
+            font-size: 26px;
             font-weight: 700;
             letter-spacing: 5px;
             color: #72c9c4;
             text-decoration: none;
+            text-transform: uppercase;
         }
 
         nav a {
@@ -275,16 +276,16 @@
 <div class="page">
 
     <header>
-        <a class="logo" href="index.html">NOXAM</a>
+        <a class="logo" href="index.html">VOX VOID</a>
         <nav>
-            <a href="archive.html">ARCHIVE</a>
-            <a class="active" href="about.html">ABOUT</a>
+            <a href="songs.html">ПЕСНИ</a>
+            <a class="active" href="about.html">О ПРОЕКТЕ</a>
         </nav>
     </header>
 
     <main>
-        <div class="classification">Project Manifesto / Concept</div>
-        <h1>About NoxAm</h1>
+        <div class="classification">Концепция / Манифест</div>
+        <h1>О проекте</h1>
 
         <div class="statement">
             Технологии не заменяют автора — они убирают технические барьеры между замыслом и звучанием.
@@ -292,26 +293,26 @@
 
         <section class="manifesto">
             <p>
-                Использование искусственного интеллекта в искусстве сегодня вызывает споры. Но для NoxAm нейросеть — это не «кнопка для генерации контента», а мощный ассистент и инструмент студийного продакшена.
+                <strong>Vox Void</strong> — музыкальный проект Романа Попова на стыке альтернативного, прогрессивного и трип-рока. В основе саунда лежат гипнотические басовые линии, минималистичные гитарные рисунки и меланхоличная атмосфера.
             </p>
             <p>
-                В центре каждого произведения всегда остается человек: живой опыт, авторские тексты, мелодические ходы, сыгранные на гитаре партии и эмоциональный нерв. Алгоритмы берут на себя рутину и воплощение сложных аранжировок, позволяя независимой идее звучать так, как раньше было доступно только крупным студиям.
+                В центре каждой песни всегда остается человек: живой опыт, авторские тексты, мелодические ходы и гармонии, рожденные на гитаре. Алгоритмы помогают воплотить сложные аранжировки и подобрать нужный вокальный тембр, позволяя независимой идее обрести законченную форму.
             </p>
 
             <div class="principles">
                 <div class="principle-item">
-                    <h3>01. Human Core</h3>
-                    <p>Смысл, драматургия, текст и живые гитарные гармонии создаются автором. ИИ не придумывает за человека то, что он чувствует.</p>
+                    <h3>01. Авторские тексты и музыка</h3>
+                    <p>Смысл, драматургия, стихи и гитарные гармонии создаются человеком. Нейросеть не придумывает за автора то, что он прожил и почувствовал.</p>
                 </div>
 
                 <div class="principle-item">
-                    <h3>02. AI Assisted</h3>
-                    <p>Нейросетевые модели привлекаются для поиска вокального тембра, расширения партитур и синтеза звучания, превращая набросок в законченное полотно.</p>
+                    <h3>02. AI-вокал и продакшн</h3>
+                    <p>Современные генеративные модели используются как студийный инструмент — для поиска точной вокальной подачи, тембра и аранжировки, превращая акустический набросок в плотный трек.</p>
                 </div>
 
                 <div class="principle-item">
-                    <h3>03. Open Process</h3>
-                    <p>Честный подход к слушателю. Проект не скрывает методы создания и документирует следы творческого процесса в цифровом архиве.</p>
+                    <h3>03. Открытость и живой звук</h3>
+                    <p>Честный подход к слушателю без попыток выдать синтезированный голос за живой. При этом Vox Void развивается как открытый проект с планами выхода на сцену в живом составе.</p>
                 </div>
             </div>
         </section>
@@ -319,9 +320,9 @@
 
     <footer>
         <button class="footer-author-btn" id="openContactModal">
-            NoxAm / Roman Popov ↗
+            Vox Void / Роман Попов ↗
         </button>
-        <span>Human created / AI assisted</span>
+        <span>Авторские тексты + авторская музыка + AI-вокал</span>
     </footer>
 
 </div>
@@ -330,11 +331,12 @@
 <div class="modal-overlay" id="contactModal">
     <div class="modal-window">
         <button class="modal-close" id="closeContactModal">&times;</button>
-        <div class="modal-tag">Contact / Creator</div>
+        <div class="modal-tag">Контакты / Автор</div>
         <h3>Роман Попов</h3>
-        <p>Автор проекта NoxAm. По вопросам сотрудничества, релизов и использования музыки:</p>
+        <p>Автор проекта Vox Void. По вопросам сотрудничества, релизов и поиска музыкантов для живого состава (Алматы):</p>
         
         <div class="modal-links">
+            <!-- Замени почту и Telegram на актуальные для Vox Void -->
             <a href="mailto:noxam.music@gmail.com">Email: noxam.music@gmail.com ↗</a>
             <a href="https://t.me/NoxAm_music" target="_blank" rel="noopener">Telegram ↗</a>
         </div>

@@ -228,50 +228,10 @@
     </header>
 
     <main>
-        <div class="classification">
-            Vox Void / Дискография
-        </div>
-
-        <h1>Песни</h1>
-
-        <div class="year">2026</div>
-
-        <!-- ПЕСНЯ 1 (замени на актуальный сингл Vox Void) -->
-        <div class="track">
-            <div class="track-left">
-                <a href="track-1.html">
-                    <img class="track-thumb" src="images/Obl-PianVech.webp" alt="Обложка песни" loading="lazy">
-                </a>
-
-                <div class="track-info">
-                    <h2><a href="track-1.html">Название первой песни Vox Void</a></h2>
-                    <p>Сингл • Авторские тексты и музыка / AI-вокал</p>
-                </div>
-            </div>
-
-            <a class="open" href="track-1.html">
-                Открыть →
-            </a>
-        </div>
-
-        <!-- ШАБЛОН ДЛЯ СЛЕДУЮЩЕЙ ПЕСНИ (просто раскомментируй при добавлении)
-        <div class="track">
-            <div class="track-left">
-                <a href="track-2.html">
-                    <img class="track-thumb" src="images/cover-2.webp" alt="Обложка песни" loading="lazy">
-                </a>
-
-                <div class="track-info">
-                    <h2><a href="track-2.html">Название второй песни</a></h2>
-                    <p>Сингл • Авторские тексты и музыка / AI-вокал</p>
-                </div>
-            </div>
-
-            <a class="open" href="track-2.html">
-                Открыть →
-            </a>
-        </div>
-        -->
+       
+    <div class="classification">Vox Void / Дискография</div>
+    <h1>Песни</h1>
+    <div id="songs-list"></div>
 
     </main>
 
@@ -281,6 +241,37 @@
     </footer>
 
 </div>
+<script src="tracks.js"></script>
+<script>
+    const songsList = document.getElementById('songs-list');
+    if (typeof TRACKS !== 'undefined' && songsList) {
+        let currentYear = '';
+        let html = '';
 
+        TRACKS.forEach(track => {
+            if (track.year !== currentYear) {
+                currentYear = track.year;
+                html += `<div class="year">${currentYear}</div>`;
+            }
+
+            html += `
+                <div class="track">
+                    <div class="track-left">
+                        <a href="${track.page}">
+                            <img class="track-thumb" src="${track.cover}" alt="Обложка песни ${track.title}" loading="lazy">
+                        </a>
+                        <div class="track-info">
+                            <h2><a href="${track.page}">${track.title}</a></h2>
+                            <p>${track.meta}</p>
+                        </div>
+                    </div>
+                    <a class="open" href="${track.page}">Открыть →</a>
+                </div>
+            `;
+        });
+
+        songsList.innerHTML = html;
+    }
+</script>
 </body>
 </html>

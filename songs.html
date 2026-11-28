@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="images/logo.webp">
-    <title>Archive — NoxAm</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>Песни — Vox Void</title>
+    <meta name="description" content="Все песни проекта Vox Void (Роман Попов): тексты, аудио и ссылки на стриминговые площадки.">
 
     <style>
         * {
@@ -23,6 +24,12 @@
             font-family: Arial, Helvetica, sans-serif;
         }
 
+        .page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
         header {
             padding: 28px 7vw;
             border-bottom: 1px solid rgba(74, 180, 177, 0.18);
@@ -32,11 +39,12 @@
         }
 
         .logo {
-            font-size: 28px;
+            font-size: 26px;
             font-weight: 700;
             letter-spacing: 5px;
             color: #72c9c4;
             text-decoration: none;
+            text-transform: uppercase;
         }
 
         nav a {
@@ -47,12 +55,15 @@
             letter-spacing: 1px;
         }
 
-        nav a:hover {
+        nav a:hover,
+        nav a.active {
             color: #e5a84b;
         }
 
         main {
+            flex: 1;
             max-width: 1000px;
+            width: 100%;
             margin: 0 auto;
             padding: 80px 7vw;
         }
@@ -87,6 +98,11 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 20px;
+        }
+
+        .track:last-child {
+            border-bottom: 1px solid rgba(74, 180, 177, 0.18);
         }
 
         /* Блок с миниатюрой и текстом трека */
@@ -97,8 +113,8 @@
         }
 
         .track-thumb {
-            width: 60px;
-            height: 60px;
+            width: 64px;
+            height: 64px;
             border-radius: 4px;
             object-fit: cover;
             border: 1px solid rgba(74, 180, 177, 0.25);
@@ -116,7 +132,16 @@
             margin: 0 0 8px 0;
             font-size: 24px;
             font-weight: 500;
+        }
+
+        .track-info h2 a {
             color: #dce8e7;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .track-info h2 a:hover {
+            color: #e5a84b;
         }
 
         .track-info p {
@@ -130,6 +155,8 @@
             text-decoration: none;
             font-size: 13px;
             letter-spacing: 1px;
+            white-space: nowrap;
+            transition: color 0.2s ease;
         }
 
         .open:hover {
@@ -137,13 +164,13 @@
         }
 
         footer {
-            margin-top: 80px;
             padding: 22px 7vw;
             border-top: 1px solid rgba(74, 180, 177, 0.12);
             color: #627473;
             font-size: 12px;
             display: flex;
             justify-content: space-between;
+            align-items: center;
         }
 
         @media (max-width: 700px) {
@@ -161,8 +188,8 @@
             }
 
             .track {
-                align-items: flex-start;
-                gap: 20px;
+                align-items: center;
+                gap: 16px;
             }
 
             .track-left {
@@ -170,14 +197,19 @@
             }
 
             .track-thumb {
-                width: 52px;
-                height: 52px;
+                width: 54px;
+                height: 54px;
+            }
+
+            .track-info h2 {
+                font-size: 20px;
             }
 
             footer {
                 padding: 18px 6vw;
-                gap: 20px;
+                gap: 12px;
                 flex-direction: column;
+                align-items: flex-start;
             }
         }
     </style>
@@ -185,46 +217,70 @@
 
 <body>
 
-<header>
-    <a class="logo" href="index.html">NOXAM</a>
-    <nav>
-        <a href="archive.html">ARCHIVE</a>
-        <a href="about.html">ABOUT</a>
-    </nav>
-</header>
+<div class="page">
 
-<main>
-    <div class="classification">
-        NoxAm / Digital Archive
-    </div>
+    <header>
+        <a class="logo" href="index.html">VOX VOID</a>
+        <nav>
+            <a class="active" href="songs.html">ПЕСНИ</a>
+            <a href="about.html">О ПРОЕКТЕ</a>
+        </nav>
+    </header>
 
-    <h1>Archive</h1>
-
-    <div class="year">2026</div>
-
-    <div class="track">
-        <div class="track-left">
-            <!-- Миниатюра обложки со ссылкой на релиз -->
-            <a href="pyanyj-vecher.html">
-                <img class="track-thumb" src="images/Obl-PianVech.webp" alt="Обложка трека Пьяный вечер" loading="lazy">
-            </a>
-
-            <div class="track-info">
-                <h2>Пьяный вечер</h2>
-                <p>Original song / Lyrics & melody by Roman Popov</p>
-            </div>
+    <main>
+        <div class="classification">
+            Vox Void / Дискография
         </div>
 
-        <a class="open" href="pyanyj-vecher.html">
-            OPEN →
-        </a>
-    </div>
-</main>
+        <h1>Песни</h1>
 
-<footer>
-    <span>NoxAm / Roman Popov</span>
-    <span>Human created / AI assisted</span>
-</footer>
+        <div class="year">2026</div>
+
+        <!-- ПЕСНЯ 1 (замени на актуальный сингл Vox Void) -->
+        <div class="track">
+            <div class="track-left">
+                <a href="track-1.html">
+                    <img class="track-thumb" src="images/Obl-PianVech.webp" alt="Обложка песни" loading="lazy">
+                </a>
+
+                <div class="track-info">
+                    <h2><a href="track-1.html">Название первой песни Vox Void</a></h2>
+                    <p>Сингл • Авторские тексты и музыка / AI-вокал</p>
+                </div>
+            </div>
+
+            <a class="open" href="track-1.html">
+                Открыть →
+            </a>
+        </div>
+
+        <!-- ШАБЛОН ДЛЯ СЛЕДУЮЩЕЙ ПЕСНИ (просто раскомментируй при добавлении)
+        <div class="track">
+            <div class="track-left">
+                <a href="track-2.html">
+                    <img class="track-thumb" src="images/cover-2.webp" alt="Обложка песни" loading="lazy">
+                </a>
+
+                <div class="track-info">
+                    <h2><a href="track-2.html">Название второй песни</a></h2>
+                    <p>Сингл • Авторские тексты и музыка / AI-вокал</p>
+                </div>
+            </div>
+
+            <a class="open" href="track-2.html">
+                Открыть →
+            </a>
+        </div>
+        -->
+
+    </main>
+
+    <footer>
+        <span>Vox Void / Роман Попов</span>
+        <span>Авторские тексты + авторская музыка + AI-вокал</span>
+    </footer>
+
+</div>
 
 </body>
 </html>

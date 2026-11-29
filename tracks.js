@@ -11,7 +11,7 @@ const TRACKS = [
     {
         title: "Пьяный вечер",
         year: "2026",
-        meta: "Сингл • Авторские тексты и музыка / AI-вокал",
+        meta: "Сингл • Текст и аккорды",
         cover: "images/arts/PjaVe.webp",
         page: "tracks/pyanyj-vecher.html",
         ytMusic: "https://www.youtube.com/@VoxVoid-muse",

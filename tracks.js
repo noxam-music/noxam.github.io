@@ -2,7 +2,7 @@ const TRACKS = [
     {
         title: "Мне бы улететь",
         year: "2026",
-        meta: "Сингл • Текст и аккорды (Em)",
+        meta: "Сингл • Текст и аккорды",
         cover: "images/arts/mbu-obl.webp",
         page: "tracks/mne-by-uletet.html",
         ytMusic: "https://www.youtube.com/@VoxVoid-muse",

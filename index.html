@@ -150,15 +150,14 @@
         }
 
         .hero-logo {
-            width: 100%;
-            max-width: 380px;
-            height: auto;
-            opacity: 1.0;
-            filter: drop-shadow(0 0 35px rgba(114, 201, 196, 0.15));
-            transition: opacity 0.3s ease, transform 0.3s ease;
-            user-select: none;
-            pointer-events: none;
-        }
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    opacity: 1.0;
+    filter: drop-shadow(0 0 40px rgba(114, 201, 196, 0.18));
+    user-select: none;
+    pointer-events: none;
+}
 
         /* Блок Свежего релиза */
         .latest-section {
@@ -376,21 +375,21 @@
 
         @media (max-width: 850px) {
             .hero {
-                flex-direction: column-reverse;
-                align-items: flex-start;
-                gap: 30px;
-                min-height: auto;
-            }
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 20px;
+        min-height: auto;
+    }
 
-            .hero-visual {
-                width: 100%;
-                justify-content: flex-start;
-            }
+    .hero-visual {
+        width: 100%;
+        justify-content: flex-start;
+    }
 
-            .hero-logo {
-                max-width: 220px;
-                opacity: 0.85;
-            }
+    .hero-logo {
+        max-width: 120px; /* Было 220px — теперь компактно и не съедает экран */
+        opacity: 0.9;
+    }
 
             .latest-card {
                 flex-direction: column;

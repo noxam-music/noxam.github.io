@@ -299,7 +299,7 @@
 
     <div class="cover-wrapper">
         <!-- Поменяй имя файла на актуальное из папки images/arts/ -->
-        <img src="../images/arts/obl-mne-by-uletet.webp" alt="Обложка песни Мне бы улететь — Vox Void">
+        <img src="../images/arts/mbu-obl.webp" alt="Обложка песни Мне бы улететь — Vox Void">
     </div>
 
     <!-- 1. БЛОК АВТОРСТВА -->

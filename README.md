@@ -1,5 +1,3 @@
-# noxam.github.io
-NoxAm — digital archive
 # Сайт проекта Vox Void (NoxAm Production)
 
 Статический сайт на GitHub Pages (`noxam-music.github.io`) для сольного музыкального проекта **Vox Void** (Роман Попов).

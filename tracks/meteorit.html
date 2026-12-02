@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/webp" href="../images/fav.webp?v=2">
+    <title>Метеорит — Vox Void</title>
+    <meta name="description" content="Текст песни, аккорды и ссылки на стриминги трека «Метеорит» проекта Vox Void (Роман Попов).">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            min-height: 100%;
+        }
+
+        body {
+            background: #000;
+            color: #d8e3e2;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 28px 7vw;
+            border-bottom: 1px solid rgba(74, 180, 177, 0.18);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: 5px;
+            color: #72c9c4;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        nav a {
+            color: #a8bdbc;
+            text-decoration: none;
+            margin-left: 28px;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover {
+            color: #e5a84b;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 7vw;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 30px;
+            color: #72c9c4;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 1px;
+            transition: color 0.2s ease;
+        }
+
+        .back-link:hover {
+            color: #e5a84b;
+        }
+
+        .classification {
+            color: #e5a84b;
+            font-size: 12px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0 0 20px 0;
+            font-size: clamp(36px, 6vw, 64px);
+            line-height: 1.1;
+            letter-spacing: -1px;
+            color: #e4eeee;
+        }
+
+        .cover-wrapper {
+            margin: 25px 0 35px 0;
+            max-width: 400px;
+        }
+
+        .cover-wrapper img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            border: 1px solid rgba(74, 180, 177, 0.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            display: block;
+        }
+
+        .metadata-box {
+            border-left: 2px solid #e5a84b;
+            padding-left: 18px;
+            margin: 25px 0 35px 0;
+            color: #8b9f9e;
+            font-size: 14px;
+        }
+
+        .metadata-box p {
+            margin: 4px 0;
+        }
+
+        .metadata-box strong {
+            color: #dce8e7;
+        }
+
+        /* Компактный встроенный плеер YouTube */
+        .player-wrapper {
+            margin: 20px 0 30px 0;
+            border-radius: 6px;
+            overflow: hidden;
+            border: 1px solid rgba(74, 180, 177, 0.25);
+            background: #060d0e;
+        }
+
+        .player-wrapper iframe {
+            display: block;
+            width: 100%;
+            height: 220px;
+            border: 0;
+        }
+
+        /* Кнопки стримингов */
+        .listen-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 16px 0 40px 0;
+        }
+
+        .listen-btn {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(114, 201, 196, 0.08);
+            color: #72c9c4;
+            border: 1px solid rgba(114, 201, 196, 0.25);
+            padding: 10px 18px;
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+        }
+
+        .listen-btn:hover {
+            background: #e5a84b;
+            border-color: #e5a84b;
+            color: #071315;
+            font-weight: 500;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 45px 0 18px 0;
+            gap: 12px;
+        }
+
+        .section-title {
+            margin: 0;
+            color: #72c9c4;
+            font-size: 15px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* Заметка автора */
+        .author-note {
+            background: rgba(74, 180, 177, 0.03);
+            border-left: 2px solid #72c9c4;
+            padding: 18px 22px;
+            margin: 18px 0 40px 0;
+            color: #a8bdbc;
+            font-size: 15px;
+            line-height: 1.75;
+        }
+
+        .author-note p {
+            margin: 0 0 10px 0;
+        }
+
+        .author-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Кнопка копирования аккордов */
+        .copy-btn {
+            background: rgba(229, 168, 75, 0.1);
+            color: #e5a84b;
+            border: 1px solid rgba(229, 168, 75, 0.3);
+            padding: 6px 14px;
+            font-size: 12px;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            background: #e5a84b;
+            color: #071315;
+        }
+
+        /* Блок с текстом и аккордами */
+        .chords-box {
+            font-family: 'Consolas', 'Courier New', monospace;
+            font-size: 15px;
+            color: #dce8e7;
+            background: rgba(74, 180, 177, 0.04);
+            border: 1px solid rgba(74, 180, 177, 0.15);
+            border-radius: 6px;
+            padding: 28px;
+            line-height: 1.65;
+            overflow-x: auto;
+            margin: 0;
+        }
+
+        .chord {
+            color: #e5a84b;
+            font-weight: 700;
+        }
+
+        .section-note {
+            color: #718584;
+            font-style: italic;
+        }
+
+        footer {
+            margin-top: 80px;
+            padding: 22px 7vw;
+            border-top: 1px solid rgba(74, 180, 177, 0.12);
+            color: #627473;
+            font-size: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                padding: 22px 6vw;
+            }
+
+            nav a {
+                margin-left: 14px;
+                font-size: 12px;
+            }
+
+            main {
+                padding: 40px 6vw;
+            }
+
+            .chords-box {
+                padding: 18px;
+                font-size: 13px;
+            }
+
+            footer {
+                padding: 18px 6vw;
+                gap: 15px;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a class="logo" href="../index.html">VOX VOID</a>
+    <nav>
+        <a href="../songs.html">ПЕСНИ</a>
+        <a href="../about.html">О ПРОЕКТЕ</a>
+    </nav>
+</header>
+
+<main>
+    <a class="back-link" href="../songs.html">← ВСЕ ПЕСНИ</a>
+
+    <div class="classification">Vox Void / Сингл</div>
+    <h1>Метеорит</h1>
+
+    <div class="cover-wrapper">
+        <img src="../images/arts/meteorit.webp" alt="Обложка песни Метеорит — Vox Void">
+    </div>
+
+    <!-- 1. БЛОК АВТОРСТВА -->
+    <div class="metadata-box">
+        <p><strong>Проект:</strong> Vox Void (NoxAm Production)</p>
+        <p><strong>Автор музыки и слов:</strong> Роман Попов</p>
+        <p><strong>Вокал и продакшн:</strong> AI-вокал / аранжировка</p>
+        <p><strong>Год релиза:</strong> 2026</p>
+    </div>
+
+    <!-- 2. СЛУШАТЬ ТРЕК (Плеер YouTube + кнопки площадок) -->
+    <div class="section-header">
+        <div class="section-title">Слушать</div>
+    </div>
+
+    <!-- ПОСЛЕ РЕЛИЗА В ПЯТНИЦУ ВСТАВЬ 11-ЗНАЧНЫЙ ID РОЛИКА YOUTUBE/YOUTUBE MUSIC НИЖЕ И УБЕРИ КОММЕНТАРИИ
+    <div class="player-wrapper">
+        <iframe src="https://www.youtube-nocookie.com/embed/ID_ВИДЕО" title="Метеорит — Vox Void" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+    -->
+
+    <div class="listen-buttons">
+        <a class="listen-btn" href="https://open.spotify.com/artist/5l2wK6OtstMoyrN6gEc06q?si=rq7AXbzvRIGpNuHRRcQRCw" target="_blank" rel="noopener">Spotify ↗</a>
+        <a class="listen-btn" href="https://music.apple.com/ru/artist/vox-void/6835633011" target="_blank" rel="noopener">Apple Music ↗</a>
+        <a class="listen-btn" href="https://www.youtube.com/@VoxVoid-muse" target="_blank" rel="noopener">YouTube Music ↗</a>
+        <a class="listen-btn" href="https://zvuk.com/artist/214916745" target="_blank" rel="noopener">Звук ↗</a>
+    </div>
+
+    <!-- 3. ЗАМЕТКА АВТОРА (раскомментируй блок ниже, если нужно добавить комментарий к песне)
+    <div class="section-header">
+        <div class="section-title">Заметка автора</div>
+    </div>
+    <div class="author-note">
+        <p>Короткий комментарий о настроении трека, идее или гитарном строе.</p>
+    </div>
+    -->
+
+    <!-- 4. ТЕКСТ И АККОРДЫ -->
+    <div class="section-header">
+        <div class="section-title">Текст и аккорды</div>
+        <button class="copy-btn" id="copyChordsBtn">Скопировать</button>
+    </div>
+
+    <pre class="chords-box" id="chordsContent"><span class="section-note">[Вступление]</span>
+<span class="chord">Am  Asus2  F  Fmaj7  Dm  Dsus2  Esus4  E</span>
+
+<span class="section-note">[Куплет 1]</span>
+<span class="chord">Am             Asus2</span>
+Приходишь в пустую квартиру,
+<span class="chord">F              Fmaj7</span>
+Поморщишься, глядя на ужин.
+<span class="chord">Dm             Dsus2</span>
+Опять ты один в этом мире,
+<span class="chord">Esus4          E</span>
+Опять никому не нужен…
+
+И вроде бы частые встречи,
+И вроде бы есть продолженье,
+Но лишь на единственный вечер.
+Сплошные несовпаденья.
+
+<span class="section-note">[Припев]</span>
+<span class="chord">Am  Asus2</span>
+А время летит,
+<span class="chord">F   Fmaj7</span>
+Как метеорит.
+<span class="chord">Dm  Dsus2</span>
+Мы плачем навзрыд…
+<span class="chord">Esus4  E</span>
+Никто не простит…
+<span class="chord">Am  Asus2  F  Fmaj7  Dm  Dsus2  Esus4  E</span>
+Никто не простит…
+
+<span class="section-note">[Куплет 2]</span>
+А ночи проносятся мимо…
+Меняются лица в кровати…
+И чувствовать невыносимо…
+Проклятье чужих объятий…
+Сердце сжимает противно
+Былых расставаний тяжесть.
+Но хочется верить наивно,
+Что снова судьба вас свяжет.
+
+<span class="section-note">[Припев]</span>
+А время летит,
+Как метеорит…
+Мы плачем навзрыд…
+Никто не простит,
+Никто не простит…
+
+<span class="section-note">[Куплет 3]</span>
+И рвётся душа на части…
+Осколками бьёт по живому…
+В то время, когда моё счастье…
+Уже отдаётся другому…
+
+<span class="section-note">[Припев]</span>
+А время летит,
+Как метеорит…
+Мы плачем навзрыд…
+Никто не простит,
+Никто не простит…
+
+<span class="section-note">© 2026 Роман Попов. Все права защищены.</span></pre>
+</main>
+
+<footer>
+    <span>Vox Void / Роман Попов</span>
+    <span>NoxAm Production • Авторские тексты и музыка / AI-вокал</span>
+</footer>
+
+<script>
+    const copyBtn = document.getElementById('copyChordsBtn');
+    const chordsContent = document.getElementById('chordsContent');
+
+    if (copyBtn && chordsContent) {
+        copyBtn.addEventListener('click', () => {
+            navigator.clipboard.writeText(chordsContent.innerText).then(() => {
+                const originalText = copyBtn.textContent;
+                copyBtn.textContent = 'Скопировано ✓';
+                setTimeout(() => {
+                    copyBtn.textContent = originalText;
+                }, 2000);
+            });
+        });
+    }
+</script>
+
+</body>
+</html>

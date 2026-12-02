@@ -11,6 +11,15 @@ const TRACKS = [
     },
     */
     {
+        title: "Меланхолия",
+        year: "2026",
+        meta: "Сингл • Текст и аккорды",
+        cover: "images/arts/melancholia.webp",
+        page: "tracks/melancholia.html",
+        ytMusic: "https://www.youtube.com/@VoxVoid-muse",
+        spotify: "https://open.spotify.com/artist/5l2wK6OtstMoyrN6gEc06q?si=rq7AXbzvRIGpNuHRRcQRCw"
+    },
+    {
         title: "Принцесса Одиночество",
         year: "2026",
         meta: "Сингл • Текст и аккорды",
